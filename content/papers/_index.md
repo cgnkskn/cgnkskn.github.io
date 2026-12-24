@@ -115,7 +115,16 @@ Economics (Milan, poster), ANETI Lab Seminar (Budapest)*</small>
   <summary>Abstract</summary>
   <div class="abstract-body">
 
-Artificial intelligence (AI) is available to every firm on equal terms, yet large firms use it most.  I build an endogenous growth model in which firms implement AI to different degrees, depending on data that grow with their product lines. Implementation substitutes capital for labour and relaxes the span of control, since tasks performed by AI need no oversight. The efficiency cost of size therefore falls with a firm's data, and AI favours the largest incumbents, shielding them from entrants. In the calibrated model, incumbents innovate more but entrants succeed less often, doubling AI's potential raises growth by only 0.26 percentage points. Making firms' data public after a fixed lag enables entrants to innovate with them and raises welfare more than research or entry subsidies, at no fiscal cost.
+Artificial intelligence (AI) is available to every firm on equal terms, yet the largest firms use
+it most intensively. I build a Schumpeterian growth model in which a firm's own data limits how far
+it can implement AI. Implementing AI relaxes the span-of-control constraint because tasks performed
+by AI require no managerial provision. The firm therefore expands and generates more data, which
+allows it to implement AI further. This feedback loop insulates large incumbents from creative
+destruction. AI also lowers the cost of research and leads incumbents to innovate more. Yet growth
+rises only modestly as AI advances and eventually falls, since sales concentrate in the largest
+firms. Requiring firms to disclose their data after a fixed lag raises growth and welfare at no
+fiscal cost. Research and entry subsidies that achieve the same growth raise welfare by less because
+they cost more in resources.
 
   </div>
 </details>
