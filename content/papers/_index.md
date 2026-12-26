@@ -105,7 +105,7 @@ Using Turkish administrative firm-to-firm transaction data, we study how acquisi
 </details>
 
 <small>*Presented at: IEA 21st World Congress (Belgrade), JIE Summer School in International
-Economics (Milan, poster), ANETI Lab Seminar (Budapest)*</small>
+Economics (Milan, poster),  ANETI Lab Seminar (Budapest)*</small>
 
 ---
 
